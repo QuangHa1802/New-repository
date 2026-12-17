@@ -1,0 +1,18 @@
+{
+    "ten_mo_hinh": "Mô hình tập trung của sinh viên",
+    "mo_ta": "Mô phỏng sự thay đổi trạng thái tập trung của sinh viên trong một buổi học",
+    "trang_thai": [
+        "Tập trung cao",
+        "Tập trung trung bình",
+        "Tập trung thấp"
+    ],
+    "trang_thai_ban_dau": 0,
+    "so_buoc": 36,
+    "so_lan_mo_phong": 1000000,
+    "thoi_luong_moi_buoc": 5,
+    "ma_tran_xac_suat": [
+        [0.71, 0.23, 0.06],
+        [0.20, 0.62, 0.18],
+        [0.12, 0.39, 0.49]
+    ]
+}
